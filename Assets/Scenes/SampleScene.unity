@@ -767,90 +767,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &619394800
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 619394802}
-  - component: {fileID: 619394801}
-  m_Layer: 0
-  m_Name: Global Light 2D
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &619394801
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 619394800}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_ComponentVersion: 2
-  m_LightType: 4
-  m_BlendStyleIndex: 0
-  m_FalloffIntensity: 0.5
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 1
-  m_LightVolumeIntensity: 1
-  m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000
-  m_LightCookieSprite: {fileID: 0}
-  m_DeprecatedPointLightCookieSprite: {fileID: 0}
-  m_LightOrder: 0
-  m_AlphaBlendOnOverlap: 0
-  m_OverlapOperation: 0
-  m_NormalMapDistance: 3
-  m_NormalMapQuality: 2
-  m_UseNormalMap: 0
-  m_ShadowsEnabled: 0
-  m_ShadowIntensity: 0.75
-  m_ShadowSoftness: 0
-  m_ShadowSoftnessFalloffIntensity: 0.5
-  m_ShadowVolumeIntensityEnabled: 0
-  m_ShadowVolumeIntensity: 0.75
-  m_LocalBounds:
-    m_Center: {x: 0, y: -0.00000011920929, z: 0}
-    m_Extent: {x: 0.9985302, y: 0.99853027, z: 0}
-  m_PointLightInnerAngle: 360
-  m_PointLightOuterAngle: 360
-  m_PointLightInnerRadius: 0
-  m_PointLightOuterRadius: 1
-  m_ShapeLightParametricSides: 5
-  m_ShapeLightParametricAngleOffset: 0
-  m_ShapeLightParametricRadius: 1
-  m_ShapeLightFalloffSize: 0.5
-  m_ShapeLightFalloffOffset: {x: 0, y: 0}
-  m_ShapePath:
-  - {x: -0.5, y: -0.5, z: 0}
-  - {x: 0.5, y: -0.5, z: 0}
-  - {x: 0.5, y: 0.5, z: 0}
-  - {x: -0.5, y: 0.5, z: 0}
---- !u!4 &619394802
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 619394800}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &798495551
 GameObject:
   m_ObjectHideFlags: 0
@@ -1380,6 +1296,83 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1537814288}
   m_CullTransparentMesh: 1
+--- !u!1 &1766698175
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1766698178}
+  - component: {fileID: 1766698177}
+  - component: {fileID: 1766698176}
+  m_Layer: 0
+  m_Name: player
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1766698176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1766698175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0d9e75495b20b84bb66844c771196ff, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::bag
+  SlotCount: 35
+  slots:
+  - item: {fileID: 11400000, guid: b31f2096bad7f564a8801fca0008c93a, type: 2}
+    count: 3
+  - item: {fileID: 11400000, guid: a05df249251e05941a349172a5668eaf, type: 2}
+    count: 2
+  - item: {fileID: 11400000, guid: 55606715e78917b4db6736e4d61a850d, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: 2dd9629ccb228e64b8fa9e20b6ec27b1, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: d06e477717aca324b9147777c0d2442f, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: 2363fc1bf11d1e441b81e6c251cb610e, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: c988baef7996ab4468d35dac075721cc, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: c2f58c406462d9949ac756063c8f7b93, type: 2}
+    count: 1
+--- !u!114 &1766698177
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1766698175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b22cdc9e33d6e694d8f03cb4a4d5bfdd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::uimanager
+  beibao: {fileID: 0}
+  hecheng: {fileID: 0}
+--- !u!4 &1766698178
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1766698175}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 681.77344, y: 397.8134, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1986022668
 GameObject:
   m_ObjectHideFlags: 0
@@ -1663,7 +1656,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!1 &8800000000000000008
 GameObject:
   m_ObjectHideFlags: 0
@@ -2552,16 +2545,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ui
   slotPrefab: {fileID: 5851916786649011078, guid: a5b672d556786314ca9b3e4df5a1cd89, type: 3}
   gridParent: {fileID: 8800000000000000013}
-  itemIcons:
-  - {fileID: 21300000, guid: a05084ac1816d7643af9c6d15fd96036, type: 3}
-  - {fileID: 21300000, guid: 1999f038dbc9c6847ac5b34f9dbd4526, type: 3}
-  - {fileID: 21300000, guid: 756d24b1a8d001f4ca869a745cd82560, type: 3}
-  - {fileID: 21300000, guid: ca272cc5c38a05c42b6cc9221a8c474a, type: 3}
-  - {fileID: 21300000, guid: ebd2c59ab3f0116418da351f19f1e67b, type: 3}
-  - {fileID: 21300000, guid: 1ea264d313c27aa47b0fbf510998fa14, type: 3}
-  - {fileID: 21300000, guid: 52d98cf053991124594044a20d19e954, type: 3}
-  - {fileID: 21300000, guid: 1bda42ae81e1cf94a9ed1e50fb3ecc51, type: 3}
-  itemCounts: 0300000002000000010000000100000001000000010000000100000001000000
+  bags: {fileID: 1766698176}
 --- !u!1 &8800000000000000054
 GameObject:
   m_ObjectHideFlags: 0
@@ -3130,4 +3114,4 @@ SceneRoots:
   - {fileID: 8800000000000000058}
   - {fileID: 8800000000000000064}
   - {fileID: 519420032}
-  - {fileID: 619394802}
+  - {fileID: 1766698178}
