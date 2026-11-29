@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6c5e61d4aaf0f244aba0acc94a6e68a0, type: 3}
   m_Name: "\u51DD\u795E\u9970\u5760"
   m_EditorClassIdentifier: Assembly-CSharp::ItemDate
-  id: 0
-  type: 
+  id: 8
+  type: xiaohao
   icon: {fileID: 21300000, guid: ebd2c59ab3f0116418da351f19f1e67b, type: 3}
   canstack: 1
   max: 99

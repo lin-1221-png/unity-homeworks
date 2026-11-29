@@ -10,7 +10,6 @@ public class uimanager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // 题目要求：进入播放模式直接显示背包（基础题验收界面）
         beibao.SetActive(true);
         hecheng.SetActive(false);
     }

@@ -3,10 +3,7 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-/// <summary>
-/// 背包界面的渲染器：只读 <see cref="bag"/> 的数据，自己不保存副本。
-/// 数据变化由 bag.OnInventoryChanged 通知，这里只负责把 35 个格子的图标 / 数量刷新一遍。
-/// </summary>
+
 public class ui : MonoBehaviour
 {
     [Header("格子配置")]
@@ -31,10 +28,6 @@ public class ui : MonoBehaviour
         if (bags != null) bags.OnInventoryChanged -= Refresh;
     }
 
-    /// <summary>兼容旧调用名，等价于 <see cref="Refresh"/>。</summary>
-    public void summer() => Refresh();
-
-    /// <summary>按 bag.slots 重画全部格子。可以反复调用，不会重复实例化。</summary>
     public void Refresh()
     {
         if (bags == null)
@@ -68,7 +61,6 @@ public class ui : MonoBehaviour
         }
     }
 
-    /// <summary>按需实例化格子预制体，只建一次。</summary>
     void BuildViews()
     {
         int need = bags.Count;

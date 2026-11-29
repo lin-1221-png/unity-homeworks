@@ -168,6 +168,7 @@ public class bag : MonoBehaviour
             if (slots[i] != null)
             {
                 saveDatebag.saveDates[i].id = slots[i].item.id;
+                saveDatebag.saveDates[i].count= slots[i].count;
             }
 
         }
@@ -177,5 +178,64 @@ public class bag : MonoBehaviour
         Debug.Log("存档位置" + path);
         
     }
-    
+    private ItemDate FindItem(int id) 
+    {
+        ItemDate[] allitems = Resources.LoadAll<ItemDate>("Itemlist");
+        foreach (var item in allitems) 
+        {
+            if(item.id == id) 
+                return item;
+        }
+        return null;
+    }
+    public void Loadbag()
+    {
+        string Path = Application.persistentDataPath + "/bag_save.json";
+        if (!System.IO.File.Exists(Path)) 
+        {
+            Debug.Log("未检测背包存档");
+            ClearAll();
+            return;
+        }
+        string json=System.IO.File.ReadAllText(Path);
+        SaveDatebag saveDatebag=JsonUtility.FromJson<SaveDatebag>(json);
+        if (saveDatebag == null || saveDatebag.saveDates == null)
+        {
+            Debug.Log("文件已损坏");
+            return;
+
+        }
+        ClearAll();
+        for (int i = 0; i < SlotCount; i++)
+        {
+            SaveDates date =saveDatebag.saveDates[i];
+            if (date != null&& date.id != 0) 
+            {
+                ItemDate item = FindItem(date.id);
+                if (item != null)
+                {
+                    Debug.Log("找到了");
+                    slots[i] = new ItemSlot();
+                    slots[i].item=item;
+                    slots[i].count = saveDatebag.saveDates[i].count;
+                }
+
+                
+            }
+            else
+            {
+                slots[i] = null;
+            }
+        }
+        OnInventoryChanged?.Invoke();
+    }
+    //public void Start()
+    //{
+    //    Loadbag();
+    //}
+    //public void OnApplicationQuit()
+    //{
+    //    Savebag();
+    //}
+
 }
