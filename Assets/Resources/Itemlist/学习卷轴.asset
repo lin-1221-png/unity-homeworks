@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 6c5e61d4aaf0f244aba0acc94a6e68a0, type: 3}
-  m_Name: "\u5B66\u5F92\u6CD5\u6756"
+  m_Name: "\u5B66\u4E60\u5377\u8F74"
   m_EditorClassIdentifier: Assembly-CSharp::ItemDate
-  id: 6
+  id: 7
   type: xiaohao
-  icon: {fileID: 21300000, guid: 756d24b1a8d001f4ca869a745cd82560, type: 3}
+  icon: {fileID: 21300000, guid: 52d98cf053991124594044a20d19e954, type: 3}
   canstack: 1
   max: 99
-  min: 99
+  min: 1
